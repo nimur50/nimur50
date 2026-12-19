@@ -1,26 +1,34 @@
-<img src="photo.jpg" alt="Nimur Rahaman" width="110" align="right">
+<h1 align="center">Hi 👋, I'm Nimur Rahaman</h1>
 
-# Nimur Rahaman
+<h3 align="center">I turn business processes into working ERP systems and reports</h3>
 
-**Assistant Manager – MIS, ERP & Business Analysis at FORTIS GROUP, Dhaka**
+<p align="center">ERP Implementation Specialist | MIS &amp; Business Analyst | Data Reporting</p>
 
-• [ERP Implementation & Enhancement]: Lead end-to-end configuration, rollout, functional gap resolution, and ongoing optimization of enterprise ERP modules (Sales, Inventory, Supply Chain, Production, Finance/GL, and Service Management).
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nimur50&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+</p>
 
-• Business Process & Requirement Analysis: Collaborate with cross-functional business stakeholders across retail showrooms, distribution, and manufacturing to gather requirements, document workflows, and prepare clear BRDs/SRS.
+<p align="center">
+  <a href="https://nimur50.github.io">Live Dashboard</a> ·
+  <a href="https://www.linkedin.com/in/nimur-rahaman-177798445/">LinkedIn</a> ·
+  <a href="mailto:nimur50@gmail.com">nimur50@gmail.com</a>
+</p>
 
-• Enterprise Application & POS Support: Manage and troubleshoot core business applications, Retail POS systems, Sales Force Automation (SFA), and integration APIs to ensure seamless daily operations.
+## 👨‍💻 About Me
 
-• User Training & Change Management: Conduct structured multi-departmental user training, prepare user manuals, coordinate User Acceptance Testing (UAT), and drive smooth system adoption.
+I'm Nimur Rahaman, an **Assistant Manager – MIS, ERP & Business Analysis** at **FORTIS GROUP**, Dhaka, with **6 years of experience** in ERP implementation and MIS reporting in a garments group.
 
-• Reporting & Process Automation: Develop MIS dashboards, SQL queries, and automated workflows to improve data accuracy, financial reconciliation, and operational efficiency.
+I study business processes with department teams, find the gaps, and support their implementation in ERP and in-house software. I run **UAT, user training, product demos and go-live support** for Merchandising, Store, SCM, Commercial, Accounts, HR & Payroll and Operations.
 
-**[Open my live dashboard](https://nimur50.github.io)** · [LinkedIn](https://www.linkedin.com/in/nimur-rahaman-177798445/) · [nimur50@gmail.com](mailto:nimur50@gmail.com)
+I build **SQL Server, SSRS and Power BI** reports and dashboards that management uses to decide, and I validate data so the numbers can be trusted.
+With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CGPA 3.75/4.00), I bring both the business side and the technical side to every project.
 
----
+## 💞 What I'm Currently Doing
 
-| 6 years | 12 projects | 7 departments |
-| :---: | :---: | :---: |
-| in ERP and MIS | on GitHub | supported |
+- 📊 Building **Power BI** dashboards with Power Query and DAX
+- 🧠 Learning **Business Analysis** and **AI-driven data analytics**
+- 🤖 Exploring **AI tools and agents** to speed up ERP and MIS work
+- 🏭 Supporting **ERP and in-house systems** at FORTIS GROUP
 
 ## Projects
 
