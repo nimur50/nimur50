@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Nimur Rahaman</h1>
 
-<h3 align="center">I turn business processes into working ERP systems and reports</h3>
+<h3 align="center">I turn business processes into working ERP systems, Data Analyst & Business Analyst</h3>
 
 <p align="center">ERP Implementation Specialist | MIS &amp; Business Analyst | Data Reporting</p>
 
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimur50.github.io">Live Dashboard</a> ·
+  <a href="https://github.com/nimur50">Live Dashboard</a> ·
   <a href="https://www.linkedin.com/in/nimur-rahaman-177798445/">LinkedIn</a> ·
   <a href="mailto:nimur50@gmail.com">nimur50@gmail.com</a>
 </p>
