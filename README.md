@@ -11,7 +11,7 @@ I help garment and retail businesses run on ERP: process study, implementation, 
 ---
 
 | 6 years | 12 projects | 7 departments |
-| :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: |
 | in ERP and MIS | on GitHub | supported |
 
 ## Projects
