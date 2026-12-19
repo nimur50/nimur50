@@ -25,11 +25,11 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 
 ## 💞 What I'm Currently Doing
 
-• <b>ERP Implementation & Enhancement:</b> Lead end-to-end configuration, rollout, functional gap resolution, and ongoing optimization of enterprise ERP modules (Sales, Inventory, Supply Chain, Production, Finance/GL, and Service Management).
-• Business Process & Requirement Analysis: Collaborate with cross-functional business stakeholders across retail showrooms, distribution, and manufacturing to gather requirements, document workflows, and prepare clear BRDs/SRS.
-• Enterprise Application & POS Support: Manage and troubleshoot core business applications, Retail POS systems, Sales Force Automation (SFA), and integration APIs to ensure seamless daily operations.
-• User Training & Change Management: Conduct structured multi-departmental user training, prepare user manuals, coordinate User Acceptance Testing (UAT), and drive smooth system adoption.
-• Reporting & Process Automation: Develop MIS dashboards, SQL queries, and automated workflows to improve data accuracy, financial reconciliation, and operational efficiency.
+• <b>ERP Implementation & Enhancement:</b> Lead end-to-end configuration, rollout, functional gap resolution, and ongoing optimization of enterprise ERP modules (Sales, Inventory, Supply Chain, Production, Finance/GL, and Service Management).<br>
+• <b>Business Process & Requirement Analysis:</b> Collaborate with cross-functional business stakeholders across retail showrooms, distribution, and manufacturing to gather requirements, document workflows, and prepare clear BRDs/SRS.<br>
+• <b>Enterprise Application & POS Support:</b> Manage and troubleshoot core business applications, Retail POS systems, Sales Force Automation (SFA), and integration APIs to ensure seamless daily operations.<br>
+• <b>User Training & Change Management:</b> Conduct structured multi-departmental user training, prepare user manuals, coordinate User Acceptance Testing (UAT), and drive smooth system adoption.<br>
+• <b>Reporting & Process Automation:</b> Develop MIS dashboards, SQL queries, and automated workflows to improve data accuracy, financial reconciliation, and operational efficiency.
 
 
 ## Projects
