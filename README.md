@@ -67,4 +67,4 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 - 💼 LinkedIn: [Nimur Rahaman](https://www.linkedin.com/in/nimur-rahaman-177798445/)
 - ✉️ Email: [nimur50@gmail.com](mailto:nimur50@gmail.com)
 - 💬 WhatsApp: [+880 1741 427662](https://wa.me/8801741427662)
-- - 📥 [Download my CV (PDF)](https://github.com/nimur50/cv/raw/main/Nimur_Rahaman_CV_Update.pdf)
+- 📥 [Download my CV (PDF)](https://github.com/nimur50/cv/raw/main/Nimur_Rahaman_CV_Update.pdf)
