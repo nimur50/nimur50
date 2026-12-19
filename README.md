@@ -55,4 +55,4 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 - **Data and reporting:** SQL Server, stored procedures, RDL/SSRS, MS Excel, Power BI, Power Query, DAX
 - **Systems:** in-house ERP, Kandaree (textile and apparel ERP), Odoo
 - **RMG and apparel:** Style, Costing, Budget, IPO, PI, Store/Inventory, Purchase, SCM, Commercial
-- **AL Automation & Research :** Using Claude Ai, GPT,Aamma Ai
+- **AI Automation & Research :** Using Claude Ai, GPT,Aamma Ai
