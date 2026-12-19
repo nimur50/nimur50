@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nimur50">Live Dashboard</a> ·
+  <a href="https://github.com/nimur50">Git Nimur</a> ·
   <a href="https://www.linkedin.com/in/nimur-rahaman-177798445/">LinkedIn</a> ·
   <a href="mailto:nimur50@gmail.com">nimur50@gmail.com</a>
 </p>
