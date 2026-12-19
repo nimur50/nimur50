@@ -4,7 +4,15 @@
 
 **Assistant Manager – MIS, ERP & Business Analysis at FORTIS GROUP, Dhaka**
 
-I help garment and retail businesses run on ERP: process study, implementation, UAT, user training, go-live support, and the SQL Server, SSRS and Power BI reports that management uses to decide.
+• [ERP Implementation & Enhancement]: Lead end-to-end configuration, rollout, functional gap resolution, and ongoing optimization of enterprise ERP modules (Sales, Inventory, Supply Chain, Production, Finance/GL, and Service Management).
+
+• Business Process & Requirement Analysis: Collaborate with cross-functional business stakeholders across retail showrooms, distribution, and manufacturing to gather requirements, document workflows, and prepare clear BRDs/SRS.
+
+• Enterprise Application & POS Support: Manage and troubleshoot core business applications, Retail POS systems, Sales Force Automation (SFA), and integration APIs to ensure seamless daily operations.
+
+• User Training & Change Management: Conduct structured multi-departmental user training, prepare user manuals, coordinate User Acceptance Testing (UAT), and drive smooth system adoption.
+
+• Reporting & Process Automation: Develop MIS dashboards, SQL queries, and automated workflows to improve data accuracy, financial reconciliation, and operational efficiency.
 
 **[Open my live dashboard](https://nimur50.github.io)** · [LinkedIn](https://www.linkedin.com/in/nimur-rahaman-177798445/) · [nimur50@gmail.com](mailto:nimur50@gmail.com)
 
