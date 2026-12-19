@@ -59,3 +59,10 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 - **Systems:** in-house ERP, Kandaree (textile and apparel ERP), Odoo
 - **RMG and apparel:** Style, Costing, Budget, IPO, PI, Store/Inventory, Purchase, SCM, Commercial
 - **AI Automation & Research :** Using Claude Ai, GPT,Aamma Ai
+
+## 📫 Let's Connect
+
+- 🌐 Live dashboard: [nimur50.github.io](https://nimur50.github.io)
+- 💼 LinkedIn: [Nimur Rahaman](https://www.linkedin.com/in/nimur-rahaman-177798445/)
+- ✉️ Email: [nimur50@gmail.com](mailto:nimur50@gmail.com)
+
