@@ -33,7 +33,7 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 • <b>Reporting & Process Automation:</b> Develop MIS dashboards, SQL queries, and automated workflows to improve data accuracy, financial reconciliation, and operational efficiency.
 - 📊 Building **Power BI** dashboards with Power Query and DAX
 - 🧠 Learning **Business Analysis** and **AI-driven data analytics**
-
+-  🤖Exploring AI tools and agents to speed up ERP and MIS work
 
 ## Projects
 
@@ -59,6 +59,7 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 - **Systems:** in-house ERP, Kandaree (textile and apparel ERP), Odoo
 - **RMG and apparel:** Style, Costing, Budget, IPO, PI, Store/Inventory, Purchase, SCM, Commercial
 - **AI Automation & Research :** Using Claude Ai, GPT,Aamma Ai
+-  🤖Exploring AI tools and agents to speed up ERP and MIS work
 
 ## 📫 Let's Connect
 
