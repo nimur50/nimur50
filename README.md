@@ -10,9 +10,9 @@ I help garment and retail businesses run on ERP: process study, implementation, 
 
 ---
 
-| 6 years | 12 projects | 7 departments | CGPA 3.75 |
+| 6 years | 12 projects | 7 departments |
 | :---: | :---: | :---: | :---: |
-| in ERP and MIS | on GitHub | supported | B.Sc. CSE, Prime University |
+| in ERP and MIS | on GitHub | supported |
 
 ## Projects
 
