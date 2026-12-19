@@ -30,6 +30,9 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 • <b>Enterprise Application & POS Support:</b> Manage and troubleshoot core business applications, Retail POS systems, Sales Force Automation (SFA), and integration APIs to ensure seamless daily operations.<br>
 • <b>User Training & Change Management:</b> Conduct structured multi-departmental user training, prepare user manuals, coordinate User Acceptance Testing (UAT), and drive smooth system adoption.<br>
 • <b>Reporting & Process Automation:</b> Develop MIS dashboards, SQL queries, and automated workflows to improve data accuracy, financial reconciliation, and operational efficiency.
+• <b>Reporting & Process Automation:</b> Develop MIS dashboards, SQL queries, and automated workflows to improve data accuracy, financial reconciliation, and operational efficiency.
+- 📊 Building **Power BI** dashboards with Power Query and DAX
+- 🧠 Learning **Business Analysis** and **AI-driven data analytics**
 
 
 ## Projects
@@ -52,7 +55,7 @@ With a **B.Sc. in Computer Science & Engineering** from **Prime University** (CG
 ## Skills
 
 - **ERP implementation:** requirement gathering, process study, master data setup, UAT, user training, go-live support
-- **Data and reporting:** SQL Server, stored procedures, RDL/SSRS, MS Excel, Power BI, Power Query, DAX
+- **Data analysis and reporting:** SQL Server, stored procedures, RDL/SSRS, MS Excel, Power BI, Power Query, DAX
 - **Systems:** in-house ERP, Kandaree (textile and apparel ERP), Odoo
 - **RMG and apparel:** Style, Costing, Budget, IPO, PI, Store/Inventory, Purchase, SCM, Commercial
 - **AI Automation & Research :** Using Claude Ai, GPT,Aamma Ai
